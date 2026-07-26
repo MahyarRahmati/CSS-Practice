@@ -12,3 +12,44 @@ header a {
     color: white;
     text-decoration: none;
 }
+
+.image {
+    position: relative;
+}
+
+.text {
+    position: absolute;
+    top: 140px;
+    left: 20px;
+    color: white;
+}
+
+.text a{
+    background: gold;
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+}
+
+.head-text {
+    color: gold;
+}
+
+.about {
+    color: #0d2342;
+}
+.list {
+    background-color: #dbe5f3;
+}
+
+.footer {
+    background-color: #0d2342;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.footer a {
+    color: gold;
+    text-decoration: none;
+}
