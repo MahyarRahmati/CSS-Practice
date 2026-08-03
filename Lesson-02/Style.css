@@ -45,7 +45,7 @@ header{
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    font-size: 40px;
+    font-size: 36px;
     color: #fff;
     font-weight: 300;
     
@@ -184,4 +184,25 @@ footer{
     text-align: center;
 }
 
+@media screen and (max-width:995px) {
 
+    .grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+}
+
+@media screen and (max-width:500px) {
+
+    .grid{
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width:700px) {
+
+    .header2{
+        display: none;
+    }
+    
+}
