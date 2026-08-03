@@ -84,6 +84,10 @@ section{
     display: block;
 }
 
+.img-gray{
+    filter: grayscale(70%);
+}
+
 .span1{
     position: absolute;
     top: 0;
@@ -132,5 +136,52 @@ button:hover{
     background-color: #ccc;
 }
 
+.p-sec-con{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-size: 18px;
+}
+
+.form-input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+form input:focus{
+    border: 1px solid #000;
+}
+
+.form-submit{
+    padding: 10px 18px;
+    border: none;
+    background-color: #000;
+    color: #fff;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.form-submit:hover{
+    background-color: #ccc;
+    color: #000;
+}
+
+.img-map{
+    width: 100%;
+    display: block;
+}
+
+.map{
+    padding: 20px;
+}
+
+footer{
+    background-color: #000;
+    color: #fff;
+    padding: 30px;
+    text-align: center;
+}
 
 
