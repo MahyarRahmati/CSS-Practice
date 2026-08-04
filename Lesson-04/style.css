@@ -1,0 +1,169 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.sidebar{
+    width: 400px;
+    height: 100vh;
+    background: rgba(255, 0, 0, 1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 30px;
+    padding-top: 120px;
+    opacity: 75%;
+    
+}
+
+.sidebar h2{
+    color: #fff;
+    margin-bottom: 70px;
+    font-size: 40px;
+    line-height: 1.3;
+}
+
+.sidebar a{
+    display: block;
+    width: 100%;
+    color: #fff;
+    margin-bottom: 20px;
+    font-size: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.sidebar a:hover{
+    color: #000;
+    background: #fff;
+    
+}
+
+.btn-menu{
+    display: none;
+}
+
+@media screen and (max-width:995px) {
+
+    .sidebar{
+        width: 100%;
+        height: 70px;
+        padding: 10px;
+        padding-left: 60px;
+    }
+
+    .sidebar a{
+        display: none
+    }
+
+    .mobile-br{
+        display: none;
+    }
+    
+}
+
+.main-content{
+    margin-left: 400px;
+    padding: 55px;
+    padding-top: 100px;
+    overflow: hidden;
+}
+
+h1{
+    font-size: 80px;
+    color: #000;
+}
+
+.after-head{
+    font-size: 68px;
+    color: rgba(255,0,0,.8);
+    font-weight: bold;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 25px;
+    margin-top: 20px;
+}
+
+.after-head::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 70px;
+    height: 10px;
+    background: red;
+    border-radius: 10px;
+}
+
+.containar{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 40px;
+    margin-bottom: 50px;
+}
+
+.containar img{
+    width: 100%;
+    object-fit: cover;
+    opacity: 70%;
+}
+
+.containar img:hover{
+    opacity: 100%;
+    cursor: pointer;
+
+}
+
+.p-font{
+    margin-top: 40px;
+}
+
+.p-size{
+    font-size: 25px;
+}
+
+.card{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card img{
+    width: 100%;
+    filter: grayscale(70%);
+}
+
+.p-card{
+    padding: 20px 0px;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+h3{
+    font-size: 30px;
+    font-weight: 300;
+    margin-bottom: 20px;
+
+}
+
+.card-content{
+    padding: 20px;
+}
+
+.card-bg{
+    background-color: #ececec;
+}
+
+.p-span{
+    color: gray;
+    font-size: 23px;
+    margin-bottom: 20px;
+    
+}
+
+.pp{
+    font-size: 25px;
+}
