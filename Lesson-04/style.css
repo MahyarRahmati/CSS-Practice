@@ -29,10 +29,11 @@
     display: block;
     width: 100%;
     color: #fff;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
     font-size: 20px;
     text-decoration: none;
     font-weight: bold;
+    padding: 5px;
 }
 
 .sidebar a:hover{
@@ -45,30 +46,7 @@
     display: none;
 }
 
-@media screen and (max-width:995px) {
 
-    .sidebar{
-        width: 100%;
-        height: 70px;
-        padding: 10px;
-        padding-left: 60px;
-        
-    }
-
-    .sidebar a{
-        display: none
-    }
-
-    .mobile-br{
-        display: none;
-    }
-
-    .main-content{
-        margin-left: 0px;
-        width: 100%;
-    }
-    
-}
 
 .main-content{
     margin-left: 300px;
@@ -285,12 +263,63 @@ footer{
     justify-content: end;
 }
 
-@media screen and (max-width:995) {
+footer a {
+    display: inline-block;
+    margin-left: 5px;
+}
+
+
+
+@media screen and (max-width:995px) {
+
+    .sidebar{
+        width: 100%;
+        height: 70px;
+        padding: 10px;
+        padding-left: 60px;
+        position: fixed;
+        z-index: 1;
+        background-color: rgba(255, 0, 0, 1);
+        opacity: 100%;
+
+    }
+
+    .sidebar a{
+        display: none
+    }
+
+    .mobile-br{
+        display: none;
+    }
 
     .main-content{
-        display: inline-block;
+        margin-left: 0px;
         width: 100%;
+        
+    }
+
+    footer{
+        margin-left: 0px;
     }
     
 }
 
+@media screen and (max-width:700px) {
+    
+    .card{
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .table-containar{
+        grid-template-columns:repeat(1, 1fr);
+        
+    }
+
+    .table-containar{
+        margin-bottom: 20px;
+    }
+
+    .containar{
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
